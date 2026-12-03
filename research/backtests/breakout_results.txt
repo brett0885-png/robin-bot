@@ -1,0 +1,4 @@
+  BREAKOUT ETFs 2005-2014 slip=5bps: trades=116 (12/yr) win=51.7% avg=-0.26% median=0.06% avgwin=1.55% avgloss=-2.19% PF=0.76 worst=-10.8% avghold=4.8d t=-1.1  => per $100 trade: $-0.26 sameday_exits=0% avg_stop_dist=3.5%
+  BREAKOUT ETFs 2015-2026 slip=5bps: trades=112 (10/yr) win=60.7% avg=0.44% median=0.63% avgwin=2.02% avgloss=-2.00% PF=1.56 worst=-8.7% avghold=4.5d t=1.9  => per $100 trade: $0.44 sameday_exits=2% avg_stop_dist=3.4%
+  BREAKOUT LargeCaps(survivor-biased) 2005-2014 slip=10bps: trades=279 (28/yr) win=50.5% avg=-0.07% median=0.03% avgwin=2.45% avgloss=-2.65% PF=0.95 worst=-17.7% avghold=4.7d t=-0.3  => per $100 trade: $-0.07 sameday_exits=0% avg_stop_dist=4.9%
+  BREAKOUT LargeCaps(survivor-biased) 2015-2026 slip=10bps: trades=255 (22/yr) win=51.8% avg=0.09% median=0.22% avgwin=2.65% avgloss=-2.66% PF=1.07 worst=-18.1% avghold=4.6d t=0.4  => per $100 trade: $0.09 sameday_exits=2% avg_stop_dist=4.7%

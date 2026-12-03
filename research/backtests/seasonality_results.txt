@@ -1,0 +1,4 @@
+SPY 2015-01-02..2026-09-25 days=2950
+  cumulative overnight (close->open) growth x2.23; intraday (open->close) x1.67
+  mean overnight 0.030%/day, mean intraday 0.021%/day
+  turn-of-month (last day + first 3): mean 0.063%/day n=564 ; other days 0.048%/day n=2386

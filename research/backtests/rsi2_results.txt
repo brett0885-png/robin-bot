@@ -1,0 +1,29 @@
+loaded ETFs=18 stocks=40; data through 2026-09-25
+  ETFs 2005-2014 {'entry': 'close', 'slip_bps': 5}: trades=1372 (137/yr) win=70.8% avg=0.30% median=0.64% avgwin=1.22% avgloss=-1.94% PF=1.53 worst=-20.2% avghold=3.6d t=5.0  => per $100 trade: $0.30
+  ETFs 2015-2026 {'entry': 'close', 'slip_bps': 5}: trades=1661 (142/yr) win=69.0% avg=0.33% median=0.64% avgwin=1.31% avgloss=-1.85% PF=1.58 worst=-27.1% avghold=3.7d t=6.5  => per $100 trade: $0.33
+  ETFs 2005-2014 {'entry': 'close', 'slip_bps': 15}: trades=1372 (137/yr) win=65.4% avg=0.10% median=0.44% avgwin=1.11% avgloss=-1.82% PF=1.15 worst=-20.4% avghold=3.6d t=1.6  => per $100 trade: $0.10
+  ETFs 2015-2026 {'entry': 'close', 'slip_bps': 15}: trades=1661 (142/yr) win=64.1% avg=0.13% median=0.44% avgwin=1.20% avgloss=-1.78% PF=1.21 worst=-27.3% avghold=3.7d t=2.6  => per $100 trade: $0.13
+  ETFs 2005-2014 {'entry': 'nextopen', 'slip_bps': 5}: trades=1354 (136/yr) win=68.6% avg=0.27% median=0.56% avgwin=1.20% avgloss=-1.77% PF=1.48 worst=-18.3% avghold=2.9d t=4.7  => per $100 trade: $0.27
+  ETFs 2015-2026 {'entry': 'nextopen', 'slip_bps': 5}: trades=1661 (142/yr) win=66.9% avg=0.26% median=0.49% avgwin=1.24% avgloss=-1.73% PF=1.45 worst=-23.4% avghold=2.9d t=5.1  => per $100 trade: $0.26
+  ETFs 2005-2014 {'entry': 'nextopen', 'slip_bps': 15}: trades=1354 (136/yr) win=61.6% avg=0.07% median=0.36% avgwin=1.12% avgloss=-1.63% PF=1.11 worst=-18.5% avghold=2.9d t=1.2  => per $100 trade: $0.07
+  ETFs 2015-2026 {'entry': 'nextopen', 'slip_bps': 15}: trades=1661 (142/yr) win=60.4% avg=0.06% median=0.29% avgwin=1.16% avgloss=-1.63% PF=1.09 worst=-23.6% avghold=2.9d t=1.2  => per $100 trade: $0.06
+  ETFs 2005-2014 {'entry': 'close', 'slip_bps': 5, 'stop_pct': 0.05}: trades=1395 (139/yr) win=70.6% avg=0.27% median=0.64% avgwin=1.24% avgloss=-2.06% PF=1.45 worst=-9.7% avghold=3.4d t=5.0  => per $100 trade: $0.27
+  ETFs 2015-2026 {'entry': 'close', 'slip_bps': 5, 'stop_pct': 0.05}: trades=1679 (143/yr) win=68.8% avg=0.20% median=0.64% avgwin=1.33% avgloss=-2.30% PF=1.27 worst=-12.1% avghold=3.4d t=3.5  => per $100 trade: $0.20
+  ETFs 2005-2014 {'entry': 'close', 'slip_bps': 5, 'stop_pct': 0.1}: trades=1376 (137/yr) win=70.7% avg=0.29% median=0.64% avgwin=1.23% avgloss=-1.97% PF=1.51 worst=-12.7% avghold=3.6d t=5.0  => per $100 trade: $0.29
+  ETFs 2015-2026 {'entry': 'close', 'slip_bps': 5, 'stop_pct': 0.1}: trades=1661 (142/yr) win=69.0% avg=0.25% median=0.64% avgwin=1.31% avgloss=-2.10% PF=1.39 worst=-12.1% avghold=3.6d t=4.5  => per $100 trade: $0.25
+  LargeCaps(survivor-biased) 2005-2014 {'entry': 'close', 'slip_bps': 10}: trades=2749 (274/yr) win=66.5% avg=0.25% median=0.65% avgwin=1.70% avgloss=-2.63% PF=1.28 worst=-20.8% avghold=3.9d t=4.2  => per $100 trade: $0.25
+  LargeCaps(survivor-biased) 2015-2026 {'entry': 'close', 'slip_bps': 10}: trades=3255 (278/yr) win=65.2% avg=0.24% median=0.68% avgwin=1.86% avgloss=-2.81% PF=1.24 worst=-32.7% avghold=3.9d t=4.2  => per $100 trade: $0.24
+  LargeCaps(survivor-biased) 2005-2014 {'entry': 'nextopen', 'slip_bps': 10}: trades=2722 (272/yr) win=63.6% avg=0.26% median=0.57% avgwin=1.78% avgloss=-2.40% PF=1.30 worst=-21.7% avghold=3.1d t=4.4  => per $100 trade: $0.26
+  LargeCaps(survivor-biased) 2015-2026 {'entry': 'nextopen', 'slip_bps': 10}: trades=3237 (276/yr) win=63.1% avg=0.20% median=0.56% avgwin=1.85% avgloss=-2.62% PF=1.21 worst=-27.5% avghold=3.1d t=3.6  => per $100 trade: $0.20
+  LargeCaps(survivor-biased) 2005-2014 {'entry': 'close', 'slip_bps': 10, 'stop_pct': 0.08}: trades=2779 (277/yr) win=66.2% avg=0.20% median=0.65% avgwin=1.71% avgloss=-2.76% PF=1.22 worst=-12.8% avghold=3.7d t=3.5  => per $100 trade: $0.20
+  LargeCaps(survivor-biased) 2015-2026 {'entry': 'close', 'slip_bps': 10, 'stop_pct': 0.08}: trades=3313 (282/yr) win=65.0% avg=0.09% median=0.69% avgwin=1.90% avgloss=-3.28% PF=1.08 worst=-24.4% avghold=3.6d t=1.5  => per $100 trade: $0.09
+  BASELINE ETFs 2015+: random day above SMA200, 4-day hold, no costs: avg=0.18% win=56.3% n=39335
+--- Sub-$100 ETFs only (XLU XLB XLF XLE EEM KRE XLP), whole-share-affordable at $100 cap ---
+  Sub100ETFs 2005-2014 {'entry': 'close', 'slip_bps': 5}: trades=511 (51/yr) win=70.5% avg=0.32% median=0.62% avgwin=1.23% avgloss=-1.87% PF=1.57 worst=-18.6% avghold=3.7d t=3.2  => per $100 trade: $0.32
+  Sub100ETFs 2015-2026 {'entry': 'close', 'slip_bps': 5}: trades=603 (51/yr) win=66.3% avg=0.15% median=0.58% avgwin=1.28% avgloss=-2.09% PF=1.21 worst=-27.1% avghold=3.8d t=1.5  => per $100 trade: $0.15
+  Sub100ETFs 2005-2014 {'entry': 'close', 'slip_bps': 15}: trades=511 (51/yr) win=64.0% avg=0.11% median=0.42% avgwin=1.14% avgloss=-1.71% PF=1.19 worst=-18.8% avghold=3.7d t=1.2  => per $100 trade: $0.11
+  Sub100ETFs 2015-2026 {'entry': 'close', 'slip_bps': 15}: trades=603 (51/yr) win=61.0% avg=-0.05% median=0.38% avgwin=1.18% avgloss=-1.99% PF=0.93 worst=-27.3% avghold=3.8d t=-0.5  => per $100 trade: $-0.05
+  Sub100ETFs 2005-2014 {'entry': 'nextopen', 'slip_bps': 5}: trades=502 (50/yr) win=68.3% avg=0.25% median=0.53% avgwin=1.19% avgloss=-1.77% PF=1.45 worst=-14.0% avghold=2.9d t=2.7  => per $100 trade: $0.25
+  Sub100ETFs 2015-2026 {'entry': 'nextopen', 'slip_bps': 5}: trades=602 (51/yr) win=62.1% avg=0.08% median=0.40% avgwin=1.31% avgloss=-1.93% PF=1.11 worst=-23.4% avghold=3.1d t=0.8  => per $100 trade: $0.08
+  Sub100ETFs 2005-2014 {'entry': 'close', 'slip_bps': 5, 'stop_pct': 0.1}: trades=513 (51/yr) win=70.4% avg=0.25% median=0.62% avgwin=1.25% avgloss=-2.12% PF=1.40 worst=-12.7% avghold=3.6d t=2.4  => per $100 trade: $0.25
+  Sub100ETFs 2015-2026 {'entry': 'close', 'slip_bps': 5, 'stop_pct': 0.1}: trades=603 (51/yr) win=66.3% avg=0.10% median=0.58% avgwin=1.28% avgloss=-2.24% PF=1.13 worst=-12.1% avghold=3.8d t=1.0  => per $100 trade: $0.10
